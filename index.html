@@ -1,0 +1,214 @@
+ <!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Global News</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+      <style>
+        /* Estilo opcional para un mejor aspecto */
+        body {
+            background-color: #f8f9fa;
+        }
+        .featured-articles {
+            padding-top: 40px;
+            padding-bottom: 40px;
+        }
+        .article-card {
+            border: none;
+            background-color: transparent;
+        }
+        .article-category {
+            font-weight: 500;
+            color: #0d6efd; /* Color primario de Bootstrap */
+        }
+    </style>
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Global News</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">World</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Politics</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Bussiness</a>
+        </li>
+          <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Sports</a>
+        </li>
+          <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Culture</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+      
+ <header class="container-fluid text-center text-white d-flex flex-column justify-content-center align-items-center" 
+        style="background-image: url('https://gdb.voanews.com/48e3b125-3578-493d-81c2-f3d2c7950327_cx0_cy4_cw0_w1080_h608.jpg');
+               background-size: cover;
+               background-position: center;
+               height: 70vh;">
+  <div class="bg-dark bg-opacity-50 p-4 rounded">
+    <h1>Última hora: Líderes mundiales se reúnen para debatir sobre el cambio climático</h1>
+    <p class="lead">
+      Encuentra los mejores noticias internacionales 
+    </p>
+  </div>
+</header>
+
+    <!-- Services -->
+   <div class="container top-stories">
+    <h2 class="mb-4">Top Stories</h2>
+    
+    <div class="row">
+        <div class="col-lg-3 col-md-6 mb-4">
+            <div class="card h-100">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8zcMwQmPa_t5phmLvsvlxwk0OWG4UKJh0pQ&s" class="card-img-top" alt="Reunión política en Sudamérica">
+                <div class="card-body">
+                    <h5 class="card-title">Political Shifts in South America</h5>
+                    <p class="card-text small">Recent elections bring new leadership and policy changes.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 mb-4">
+            <div class="card h-100">
+                <img src="https://s03.s3c.es/imag/_v0/700x420/0/0/e/700x420_grafico-azul-flecha.jpg" class="card-img-top" alt="Gráfico de recuperación económica">
+                <div class="card-body">
+                    <h5 class="card-title">Economic Recovery in Asia</h5>
+                    <p class="card-text small">Data confirms clear signs of strong recovery after recent downturns.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 mb-4">
+            <div class="card h-100">
+                <img src="https://thumbs.dreamstime.com/b/estadio-vac%C3%ADo-de-la-puesta-sol-en-el-recinto-deportivo-arquitectura-del-campo-f%C3%BAtbol-vista-panor%C3%A1mica-un-moderno-al-atardecer-351008466.jpg" class="card-img-top" alt="Estadio deportivo vacío">
+                <div class="card-body">
+                    <h5 class="card-title">Sports Highlights of the Week</h5>
+                    <p class="card-text small">Top moments and highlights from the world of sports.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 mb-4">
+            <div class="card h-100">
+                <img src="https://lh5.googleusercontent.com/o5vXhhtEYsFXvGAd7HV9TbZvJsf4dv9s-FD9RWnXI-zaLthapLOYA34XtyF12HJvfNorZeTHnVh9tXoOqiIioD55GIIJJjjfUPPQamEM2IE-Pah7M4dl-az4UPFL2guvM5CmtbYx" class="card-img-top" alt="Invitación a un evento cultural">
+                <div class="card-body">
+                    <h5 class="card-title">Cultural Events Around the Globe</h5>
+                    <p class="card-text small">Festivals and events celebrating diverse cultures.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section id="reviews" class="container my-5">
+      <h2 class="text-center mb-4">Reseñas</h2>
+      <div class="row">
+        <div class="col-md-6">
+          <blockquote class="blockquote">
+            <p>¡Excelente servicio y productos excelentes! Estoy satisfecho con cada compra.</p>
+            <footer class="blockquote-footer">Ivan Ivanov</footer>
+          </blockquote>
+        </div>
+        <div class="col-md-6">
+          <blockquote class="blockquote">
+            <p>¡Una tienda de confianza! ¡Muy recomendable!.</p>
+            <footer class="blockquote-footer">Anna Smirnova</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+<div class="container featured-articles">
+    <h2 class="pb-2 mb-4 border-bottom">Artículos destacados</h2>
+
+    <div class="row align-items-center mb-5 article-card">
+        <div class="col-md-6">
+            <img src="https://e01-elmundo.uecdn.es/assets/multimedia/imagenes/2021/07/31/16277125488275.jpg" class="img-fluid rounded" alt="Barco de carga en un puerto">
+        </div>
+        <div class="col-md-6">
+            <div class="p-3">
+                <p class="article-category">Economia</p>
+                <h3>El futuro del comercio mundial</h3>
+                <p class="text-muted">Un análisis en profundidad de los acuerdos comerciales modernos y su impacto en la economía global..</p>
+                <a href="#" class="stretched-link">Leer Más</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="row align-items-center mb-5 article-card">
+        <div class="col-md-6">
+            <div class="p-3">
+                <p class="article-category">Politicas</p>
+                <h3>Las relaciones internacionales en el siglo XXI</h3>
+                <p class="text-muted">Explorando la dinámica de la diplomacia y la resolución de conflictos en un mundo cambiante.</p>
+                <a href="#" class="stretched-link">Leer Más</a>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/b/b1/Europe_satellite_globe.jpg" class="img-fluid rounded" alt="Mapa del mundo">
+        </div>
+    </div>
+
+    <div class="row align-items-center mb-5 article-card">
+        <div class="col-md-6">
+            <img src="https://thumbs.dreamstime.com/b/dise%C3%B1o-futurista-del-escritorio-bonsai-garden-mesa-de-jard%C3%ADn-integrado-con-pantalla-digital-y-acentos-verdes-brillantes-383957984.jpg" class="img-fluid rounded" alt="Árbol bonsái digital">
+        </div>
+        <div class="col-md-6">
+            <div class="p-3">
+                <p class="article-category">Cultura</p>
+                <h3>La evolución del arte en la era digital</h3>
+                <p class="text-muted">Cómo la tecnología está transformando la expresión artística y el consumo a nivel mundial.</p>
+                <a href="#" class="stretched-link">Leer Más</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="row align-items-center mb-5 article-card">
+        <div class="col-md-6">
+            <div class="p-3">
+                <p class="article-category">Deportes</p>
+                <h3>El auge de los deportes electrónicos a nivel mundial</h3>
+                <p class="text-muted">Un análisis de la creciente popularidad y profesionalización de los videojuegos competitivos.</p>
+                <a href="#" class="stretched-link">Leer Más</a>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <img src="https://senet-cloud.s3.eu-central-1.amazonaws.com/assets/images/601aed4a3984b/esports_stadium_arlington.jpg" class="img-fluid rounded" alt="Escenario de un torneo de eSports">
+        </div>
+    </div>
+
+</div>
+    <!-- Contact Form -->
+
+      
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+      <div class="container text-center">
+        <p>&copy; 2025 Global News. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" type="text/javascript"></script>
+  </body>
+</html>
